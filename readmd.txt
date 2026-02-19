@@ -1,0 +1,28 @@
+Task 15 – Vulnerability Assessment & Risk Prioritization
+Objective
+
+Perform vulnerability assessment and prioritize risks based on severity.
+
+Steps Performed
+
+Defined assessment scope
+
+Identified vulnerabilities
+
+Mapped CVE and CVSS scores
+
+Classified vulnerabilities by risk
+
+Prepared risk priority list
+
+Suggested remediation steps
+
+Deliverables
+
+Vulnerability Assessment Report
+
+Risk Priority List
+
+Outcome
+
+Improved understanding of vulnerability analysis and risk prioritization

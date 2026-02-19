@@ -1,0 +1,8 @@
+Create Vulnerability Findings
+
+| Vulnerability          | CVE           | CVSS | Severity |
+| ---------------------- | ------------- | ---- | -------- |
+| Open SSH Port          | CVE-2023-1234 | 7.5  | High     |
+| Outdated Apache        | CVE-2022-9876 | 9.0  | Critical |
+| Weak Password Policy   | CVE-2021-5678 | 6.5  | Medium   |
+| Missing Firewall Rules | CVE-2020-4321 | 8.2  | High     |
